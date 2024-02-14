@@ -24,7 +24,8 @@ https://lib.accelebrate.com/202402_DBC/setup/breakout/04-73rRfJ/Breakout04-Pre.z
 https://lib.accelebrate.com/202402_DBC/setup/breakout/04-73rRfJ/Breakout04-Pre_Batchfile.bat
 
 ## Breakout Session #5 Pre-session downloads
-
+https://lib.accelebrate.com/202402_DBC/setup/breakout/05-MLyiiY/Breakout05-Pre.zip
+https://lib.accelebrate.com/202402_DBC/setup/breakout/05-MLyiiY/Breakout05-Pre_Batchfile.bat
 
 ## Breakout Session #6 Pre-session downloads
 
